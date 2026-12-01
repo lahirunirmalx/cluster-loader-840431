@@ -1,2 +1,3 @@
 # cluster-loader-840431
-Internal helper
+
+Experimental module — not yet stable.
